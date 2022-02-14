@@ -16,3 +16,13 @@ kunnen drinken.
 5. Omdat ik wil zien met wie ik match, wil ik dat elke gebruiker foto’s van zichzelf kan toevoegen, zodat iedereen weet met wie hij matched.
 
 6. Omdat ik wil zien hoe oud een gebruiker is, wil ik dat elke gebruiker zijn/haar leeftijd kan toevoegen, zodat gebruikers niet met een te oud/te jong iemand kan matchen.
+
+
+# Requirements List
+
+- De gebruiker moet kunnen matchen op basis van speciaalbier.
+- De gebruiker moet kunnen aangeven welke speciaalbier hij/zij het lekkerst vind
+- De gebruiker moet kunnen communiceren met een andere gebruiker waarmee hij gematched is.
+- De gebruiker moet een account kunnen maken en daarbij een profiel kunnen opzetten.
+- De gebruiker moet zijn profiel altijd kunnen aanpassen om correcte informatie weer te geven.
+
