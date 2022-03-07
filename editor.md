@@ -12,7 +12,7 @@ Voor mijn Text Editor heb ik geen instellingen toegepast, omdat ik denk dat deze
 
 Voordat ik begon met Blok Tech had ik de **Live Share** Extensie al, maar deze komt nu niet handig van pas omdat ik alles doe via mijn terminal met node of nodemon. 
 
-Tijdens Blok Tech heb ik de beautify extensie geinstalleerd om mijn bestanden netjes te maken met een simpele knop. Zo kan ik bijvoorbeeld mijn HTML en CSS netjes neerzetten, zodat het overzichtelijk blijft.
+Tijdens Blok Tech heb ik de **Beautify** extensie geinstalleerd om mijn bestanden netjes te maken met een simpele knop. Zo kan ik bijvoorbeeld mijn HTML en CSS netjes neerzetten, zodat het overzichtelijk blijft.
 
 Ik denk dat extensies vooral handig zijn om overzicht voor jezelf te creëren. Ik denk dat ik nog een hoop extensies ga tegenkomen en installeren.
 
