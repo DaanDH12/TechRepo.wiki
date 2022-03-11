@@ -16,6 +16,7 @@ Tijdens Blok Tech heb ik de **Beautify** extensie geinstalleerd om mijn bestande
 
 Ik denk dat extensies vooral handig zijn om overzicht voor jezelf te creëren. Ik denk dat ik nog een hoop extensies ga tegenkomen en installeren.
 
+
 ## CLI's and configurations(f.e. prompts, aliases, colors)
 
 Ik heb in mijn terminal **Oh My Zsh** geinstalleerd. Ik zag dit bij mijn docent: Danny De Vries en vond dit enorm handig. Het geeft mij terminal netjes geordend weer en elk onderdeel heeft een aparte kleur. Lijsten worden ook netjes gesorteerd, zodat het geen rommeltje wordt! 
