@@ -4,6 +4,8 @@
 
 Op dit moment gebruik ik __ayu theme__ om mijn visual studio code een bepaalde style mee te geven, daarnaast gebruik ik nog __Material Icon Theme__ om de iconen een Material Look te geven. Hierdoor lijkt mijn Visual Studio heel modern en de combinatie van deze 2 Themes maakt mijn Visual Studio Code helemaal af!
 
+![](https://i.postimg.cc/SNpFM4sw/Schermafbeelding-2022-03-11-om-15-03-57.png)
+
 ## Text Editor Settings(f.e. settings.json)
 
 Voor mijn Text Editor heb ik geen instellingen toegepast, omdat ik denk dat deze niet echt van pas komen op het moment. 
@@ -20,3 +22,6 @@ Ik denk dat extensies vooral handig zijn om overzicht voor jezelf te creëren. I
 ## CLI's and configurations(f.e. prompts, aliases, colors)
 
 Ik heb in mijn terminal **Oh My Zsh** geinstalleerd. Ik zag dit bij mijn docent: Danny De Vries en vond dit enorm handig. Het geeft mij terminal netjes geordend weer en elk onderdeel heeft een aparte kleur. Lijsten worden ook netjes gesorteerd, zodat het geen rommeltje wordt! 
+
+![](https://i.postimg.cc/VLHqhfCh/Schermafbeelding-2022-03-11-om-15-14-24.png)
+
