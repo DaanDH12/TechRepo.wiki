@@ -1,1 +1,5 @@
 # Database
+
+Je hebt veel keuzes over hoe je de database gaat gebruiken, zo kan je hem bijvoorbeeld op de site laden, geheel in de terminal of via een GUI. Voor mijn Database gebruik ik de GUI van **MongoDB** (MongoDB Compass) Deze werkt erg gebruiksvriendelijk en is enorm overzichtelijk. Ik kan deze applicatie opstarten en gelijk alle gegevens zien in mijn Atlas Cluster.
+
+Om mijn database te koppelen aan mijn matching applicatie en het gebruiken ervan heb ik gebruik gemaakt van **Mongoose** Je kan er ook voor kiezen om de gewone coding language van MongoDB te gebruiken, maar deze is erg complex. Janno beveelde onze klas Mongoose aan en deze was iets makkelijker te begrijpen. De coding language is namelijk heel letterlijk. Zo gebruik je bijvoorbeeld voor het opslaan van elementen in de database **Save**

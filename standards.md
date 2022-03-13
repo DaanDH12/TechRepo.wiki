@@ -1,1 +1,5 @@
 # Coding Standards
+
+Het is natuurlijk handig als je code ook voor andere te lezen is. Daarom is het belangrijk om een paar **Coding Standards** aan te houden, zo is het bijvoorbeeld goed om duidelijke namen te gebruiken. Als je duidelijke namen gebruikt, weet iedereen waar iets voor staat en wat het doet. Ook is het gebruikelijk om gestructureerd en netjes te werken. Als je de code gestructureerd in elkaar zet, is het voor elke kijker te lezen en te volgen. Als je alles kriskras door elkaar gaat zetten zie je na een tijdje door de bomen het bos niet meer. 
+
+Je gebruikt deze standaarden niet alleen voor andere, maar ook voor jezelf. Mocht er een fout in je code zitten, dan kan je die gemakkelijk opsporen. Ook bespaart een bepaalde structuur tijd. Als jij een structuur in je code hebt, kan je dit snel aanpassen.
