@@ -17,7 +17,7 @@
 * [Templating engine](https://github.com/DaanDH12/TechRepo/wiki/templating)
 * [Database structure](https://github.com/DaanDH12/TechRepo/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/DaanDH12/TechRepoh/wiki/javascript)
+* [JavaScript concepts](https://github.com/DaanDH12/TechRepo/wiki/javascript)
 * [Component](https://github.com/DaanDH12/TechRepo/wiki/component)
 
 ## Meta 
