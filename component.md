@@ -4,4 +4,6 @@ De component die ik ga maken voor mijn matching app is het aanpassen van je naam
 
 ## Progressive enhancement
 
-Ik ga progressive enhancement toevoegen aan mijn javascript door bijvoorbeeld een rode omlijning toe te voegen aan de invoervelden als een gebruiker zijn email of wachtwoord niet goed heeft ingevuld. Dit ga ik doen via javascript, zodat je als je alleen de javascript van de front-end uit zet. Alleen deze functie niet werkt en het inloggen/registreren nog wel! Zo bereik ik progressive enhancement en crasht mijn matching applicatie niet. 
+Ik ga progressive enhancement toevoegen aan mijn javascript door bijvoorbeeld een rode omlijning toe te voegen aan de invoervelden als een gebruiker zijn email of wachtwoord niet heeft ingevuld. Dit ga ik doen via javascript, zodat je als je alleen de javascript van de front-end uit zet. Alleen deze functie niet werkt en het inloggen/registreren nog wel! Zo bereik ik progressive enhancement en crasht mijn matching applicatie niet. 
+
+![](https://i.postimg.cc/q77CTjTg/techrepo-herokuapp-com-i-Phone-6-7-8.png)
