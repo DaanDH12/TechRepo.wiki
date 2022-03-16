@@ -21,6 +21,5 @@
 * [Component](https://github.com/DaanDH12/TechRepo/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/DaanDH12/TechRepo/wiki/feedback)
 * [Progress](https://github.com/DaanDH12/TechRepo/wiki/progress)
 * [Resources](https://github.com/DaanDH12/TechRepo/wiki/resources)
