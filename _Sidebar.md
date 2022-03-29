@@ -19,7 +19,7 @@
 ## Client-side
 * [JavaScript concepts](https://github.com/DaanDH12/TechRepo/wiki/javascript)
 * [Component](https://github.com/DaanDH12/TechRepo/wiki/component)
-* [API] (https://github.com/DaanDH12/TechRepo/wiki/api)
+* [API](https://github.com/DaanDH12/TechRepo/wiki/api)
 
 ## Meta 
 * [Progress](https://github.com/DaanDH12/TechRepo/wiki/progress)
